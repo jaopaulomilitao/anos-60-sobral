@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sobral nos Anos 60 · FACILIE</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%231D1C1A'/><circle cx='16' cy='16' r='5' fill='%23EFECE4'/></svg>">
+<meta name="description" content="Exposição digital sobre a cultura, o rádio e as personalidades de Sobral (CE) entre 1960 e 1969.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Archivo+Black&family=Bricolage+Grotesque:wght@800&family=Fraunces:wght@900&family=IBM+Plex+Mono:wght@400;500&family=Playfair+Display:ital,wght@1,900&family=Righteous&family=Syne:wght@800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .1  0 0 0 0 .1  0 0 0 0 .1  0 0 0 .5 0"/></filter></svg>
+<div class="grain" aria-hidden="true"></div>
+
+<div id="loader" aria-hidden="true">
+  <div class="rings"><i></i><i></i><i></i><i></i></div>
+  <div id="loader-year">1960</div>
+</div>
+
+<header class="nav">
+  <button id="menu-btn" class="tag" aria-expanded="false" aria-controls="drawer">
+    <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="10"/><circle cx="11" cy="11" r="6"/><circle cx="11" cy="11" r="2" fill="currentColor"/></svg>
+    <span>FACILIE · Sobral 60s</span>
+  </button>
+  <div class="signature" aria-hidden="true"><span>SOBRAL</span><b>ANOS 60</b></div>
+  <div class="tag timeline" aria-live="polite"><span>1960 – 1969</span><b id="counter">00/07</b></div>
+</header>
+
+<nav id="drawer" class="drawer" aria-label="Índice" hidden>
+  <p class="mono-label">Catálogo · 7 fichas</p>
+  <ol id="drawer-list"></ol>
+</nav>
+
+<main id="app">
+  <svg id="scroll-thread" class="scroll-thread" data-theme="light" aria-hidden="true"></svg>
+  <section id="hero" class="hero" data-title="Abertura" data-theme="light">
+    <div class="silhouette" data-sil="river"></div>
+    <p class="mono-label">Exposição · FACILIE</p>
+    <h1 class="hero-years">1960<span>–</span>1969</h1>
+    <p class="hero-place">SOBRAL · CEARÁ</p>
+    <p id="hero-text" class="mono echo"></p>
+    <p class="scroll-hint">role para começar</p>
+  </section>
+  <div id="chapters"></div>
+  <footer id="colophon" class="colophon" data-title="Colofão"></footer>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<script src="data.js"></script>
+<script src="radioAudioEngine.js"></script>
+<script src="vintageRadio.js"></script>
+<script src="scrollThread.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
